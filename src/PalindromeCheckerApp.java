@@ -21,8 +21,23 @@ public class PalindromeCheckerApp {
         System.out.print("Enter a word to check: ");
         String word = scanner.nextLine();
 
-        // For now, just display what user entered
-        System.out.println("You entered: " + word);
+        // =============================
+        // UC3: Reverse Logic Using Loop
+        // =============================
+        String reversed = "";
+
+        for (int i = word.length() - 1; i >= 0; i--) {
+            reversed = reversed + word.charAt(i);
+        }
+
+        System.out.println("\nReversed word: " + reversed);
+
+        // Compare original and reversed
+        if (word.equals(reversed)) {
+            System.out.println(word + " is a Palindrome.");
+        } else {
+            System.out.println(word + " is NOT a Palindrome.");
+        }
 
         System.out.println("\nProgram Ended Successfully.");
 
